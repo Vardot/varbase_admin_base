@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.9] - 2026-11-26
+### Fixed
+- Navigation Dashboard item breaks every admin page on Drupal 11.5: the block layout update writes a half component ([#3634037](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634037)).
+
 ## [1.0.8] - 2026-11-25
 ### Changed
 - Use caret constraints and allow Drupal 11.4 and later and Drupal 12 in Varbase Admin Base ([#3634036](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634036)).
@@ -151,7 +155,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Admin Base recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.8...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.9...1.0.x
+[1.0.9]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.7...1.0.8
 [1.0.7]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.6...1.0.7
 [1.0.6]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.5...1.0.6
