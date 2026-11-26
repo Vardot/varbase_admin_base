@@ -124,13 +124,20 @@ config:
     navigation.block_layout:
       # Simple config, so applying the recipe twice does not add the
       # Dashboard and Help items twice. The UUIDs are from
-      # navigation.block_layout.yml.
+      # navigation.block_layout.yml. The Dashboard item is written whole: on
+      # Drupal 11.4 it replaces the Shortcuts block that UUID holds, and on
+      # 11.5, where that block is gone, it is added as a complete component.
       simpleConfigUpdate:
-        sections.0.components.2622e40b-8786-4b8c-8883-19e49da53023.configuration:
-          id: navigation_dashboard
-          label: Dashboard
-          label_display: '0'
-          provider: dashboard
+        sections.0.components.2622e40b-8786-4b8c-8883-19e49da53023:
+          uuid: 2622e40b-8786-4b8c-8883-19e49da53023
+          region: content
+          configuration:
+            id: navigation_dashboard
+            label: Dashboard
+            label_display: '0'
+            provider: dashboard
+          weight: 0
+          additional: []
         sections.0.components.52e884dd-0301-4265-b2b3-9cea53a403f3:
           uuid: 52e884dd-0301-4265-b2b3-9cea53a403f3
           region: footer
