@@ -17,7 +17,8 @@
     "source": "http://cgit.drupalcode.org/varbase_admin_base"
   },
   "require": {
-    "drupal/core": "^11.4 || ^12.0",
+    "drupal/core": "^12",
+    "drupal/claro": "^3",
     "drupal/admin_audit_trail": "^1",
     "drupal/masquerade": "^2",
     "drupal/menu_admin_per_menu": "^1",
@@ -32,7 +33,7 @@
     "drupal/gin": "^5",
     "drupal/gin_toolbar": "^3",
     "drupal/gin_login": "^2",
-    "drupal/gin_everywhere": "^1",
+    "drupal/gin_everywhere": "^2",
     "drupal/gin_type_tray": "^1",
     "drupal/trash": "^3",
     "drupal/eca": "^3",
@@ -43,7 +44,7 @@
     "drupal/prevent_homepage_deletion": "^3",
     "drupal/views_bulk_operations": "^4",
     "drupal/views_bulk_edit": "^3",
-    "drupal/ui_icons": "^1",
+    "drupal/ui_icons": "^2",
     "drupal/canvas_icon_picker": "^1",
     "drupal/automatic_updates": "^4.1",
     "drupal/dashboard": "^2.2",
@@ -51,12 +52,12 @@
     "drupal/drupal_cms_helper": "^2",
     "drupal/drupical": "^1",
     "drupal/project_browser": "^2.1",
-    "drupal/sam": "^1.2",
+    "drupal/sam": "^2",
     "drupal/tagify": "^2.0",
     "drupal/view_password": "^6",
     "drupal/smart_date": "^4.3.0",
-    "drupal/varbase_recipes": "1.0.x-dev",
+    "drupal/varbase_recipes": "1.1.x-dev",
     "vardot/jquery.fancytree": "^2.38.5"
   },
-  "version": "1.0.x-dev"
+  "version": "1.1.x-dev"
 }

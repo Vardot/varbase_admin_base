@@ -30,7 +30,6 @@ layout:
         provider: views
         context_mapping: {}
         views_label: ''
-        items_per_page: none
       weight: -1
       additional: {}
     8ed4f6f9-ba92-43bc-90e1-205b8599e43c:

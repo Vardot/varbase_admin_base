@@ -25,7 +25,6 @@ install:
   - syslog
   - update
   - autosave_form
-  - settings_tray
   - taxonomy_manager
   - taxonomy_access_fix
   - coffee
