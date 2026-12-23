@@ -4,11 +4,12 @@ type: Varbase Admin
 recipes:
   # The dashboard welcome shows the user's picture.
   - core/recipes/user_picture
+  # Default Admin, its blocks and the administration theme setting.
+  - core/recipes/core_recommended_admin_theme
 install:
   - node
   - help
   - taxonomy
-  - gin
   - roleassign
   - config_perms
   - admin_audit_trail
@@ -32,10 +33,9 @@ install:
   - maxlength
   - navigation
   - navigation_extra_tools
-  - gin_toolbar
   - gin_login
   - gin_everywhere
-  - gin_type_tray
+  - type_tray
   - trash
   - eca_vbo
   - ui_icons
@@ -70,22 +70,6 @@ config:
       - navigation.settings
       - system.menu.content
       - system.menu.navigation-user-links
-    gin:
-      - block.block.gin_breadcrumbs
-      - block.block.gin_content
-      - block.block.gin_local_actions
-      - block.block.gin_messages
-      - block.block.gin_page_title
-      - block.block.gin_primary_local_tasks
-      - block.block.gin_secondary_local_tasks
-    claro:
-      - block.block.claro_breadcrumbs
-      - block.block.claro_content
-      - block.block.claro_local_actions
-      - block.block.claro_messages
-      - block.block.claro_page_title
-      - block.block.claro_primary_local_tasks
-      - block.block.claro_secondary_local_tasks
     system:
       - system.menu.footer
     # Core's own content and people admin views, created here as
@@ -156,7 +140,7 @@ config:
         max_selections: 1
     system.theme:
       simpleConfigUpdate:
-        admin: gin
+        admin: default_admin
     update.settings:
       simpleConfigUpdate:
         check.disabled_extensions: true
@@ -166,7 +150,7 @@ config:
     node.settings:
       simpleConfigUpdate:
         use_admin_theme: true
-    gin.settings:
+    default_admin.settings:
       simpleConfigUpdate:
         logo:
           path: profiles/contrib/varbase/images/varbase-medium-logo-emblem-color.png

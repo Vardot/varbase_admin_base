@@ -21,14 +21,14 @@ This recipe provides a complete admin setup including:
 - Coffee for quick administration navigation
 - Length indicator for fields
 - Navigation module with extra tools
-- Gin admin theme with toolbar, login, and everywhere integrations
+- Default Admin, the core administration theme, with the Gin Login and Gin Everywhere integrations
 - Trash module for soft delete functionality
 - ECA VBO for bulk operations workflows
 
 ## Features
 
 ### Admin Experience
-- **Gin Admin Theme**: Modern, accessible admin interface with toolbar, login page, and everywhere integration
+- **Default Admin Theme**: Drupal core's administration theme, with the login page (Gin Login) and the edit form sidebar for every content entity (Gin Everywhere)
 - **Navigation Module**: Enhanced navigation with extra tools, cache flushing, and cron access
 - **Coffee**: Quick administration menu for fast navigation
 - **Responsive Preview**: Test your site's appearance on various devices (iPhone 15, Galaxy S23, iPad Pro, etc.)

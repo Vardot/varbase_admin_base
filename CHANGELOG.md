@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Changed
+- The administration theme is Default Admin, Drupal 12's core admin theme, set up by `core/recipes/core_recommended_admin_theme`. Gin, Gin Toolbar, Gin Type Tray and the Claro blocks are removed; Gin Login, Gin Everywhere and Type Tray stay ([#3634040](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634040)).
 ### Removed
 - The `access toolbar` grants of the four roles: Drupal 12 has no Toolbar module in core, the admin UI is Navigation, and a role cannot be granted a permission that does not exist ([#3634039](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634039)).
 
