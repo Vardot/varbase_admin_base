@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.10] - 2026-12-27
+### Fixed
+- Show the Varbase logo, emblem and favicon in the administration pages of a Drupal CMS site: the paths
+  point to the images that Varbase Recipes ships ([#3620715](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3620715)).
+- Set the session cookie lifetime that Persistent Login needs, so a new site no longer shows an error in
+  the status report ([#3634041](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634041)).
+### Changed
+- Require Varbase Recipes 1.0.4.
+
 ## [1.0.9] - 2026-11-26
 ### Fixed
 - Navigation Dashboard item breaks every admin page on Drupal 11.5: the block layout update writes a half component ([#3634037](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634037)).
@@ -155,7 +164,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Admin Base recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.9...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.10...1.0.x
+[1.0.10]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.9...1.0.10
 [1.0.9]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.7...1.0.8
 [1.0.7]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.6...1.0.7
