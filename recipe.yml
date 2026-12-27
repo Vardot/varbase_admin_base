@@ -161,6 +161,11 @@ config:
     update.settings:
       simpleConfigUpdate:
         check.disabled_extensions: true
+    # Persistent Login (Varbase Users Base) needs session cookies that end with
+    # the browser. Its service parameter is out of reach for a recipe.
+    varbase_recipes.settings:
+      simpleConfigUpdate:
+        session_cookie_lifetime: 0
     user.settings:
       simpleConfigUpdate:
         register: admin_only
