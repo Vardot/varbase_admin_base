@@ -144,6 +144,11 @@ config:
     update.settings:
       simpleConfigUpdate:
         check.disabled_extensions: true
+    # Persistent Login (Varbase Users Base) needs session cookies that end with
+    # the browser. Its service parameter is out of reach for a recipe.
+    varbase_recipes.settings:
+      simpleConfigUpdate:
+        session_cookie_lifetime: 0
     user.settings:
       simpleConfigUpdate:
         register: admin_only
@@ -153,25 +158,25 @@ config:
     default_admin.settings:
       simpleConfigUpdate:
         logo:
-          path: profiles/contrib/varbase/images/varbase-medium-logo-emblem-color.png
+          path: modules/contrib/varbase_recipes/images/varbase-emblem.png
           use_default: false
         favicon:
           mimetype: image/vnd.microsoft.icon
-          path: profiles/contrib/varbase/images/favicon.ico
+          path: modules/contrib/varbase_recipes/images/favicon.ico
           use_default: false
         show_description_toggle: true
     gin_login.settings:
       simpleConfigUpdate:
         logo:
           use_default: false
-          path: themes/contrib/vartheme_bs5/logo.svg
+          path: modules/contrib/varbase_recipes/images/varbase-logo.svg
         brand_image:
           use_default: true
     navigation.settings:
       simpleConfigUpdate:
         logo:
           provider: custom
-          path: profiles/contrib/varbase/images/varbase-medium-logo-emblem-color.png
+          path: modules/contrib/varbase_recipes/images/varbase-emblem.png
           max:
             filesize: 1048576
             height: 40

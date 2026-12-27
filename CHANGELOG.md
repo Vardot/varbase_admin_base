@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Fixed
+- Status report error on every new site: Persistent Login needs a session cookie lifetime of 0 ([#3634041](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634041)).
+- Gin Login logo path is hardcoded to vartheme_bs5, which other site templates do not install ([#3620715](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3620715)).
 ### Changed
 - The administration theme is Default Admin, Drupal 12's core admin theme, set up by `core/recipes/core_recommended_admin_theme`. Gin, Gin Toolbar, Gin Type Tray and the Claro blocks are removed; Gin Login, Gin Everywhere and Type Tray stay ([#3634040](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634040)).
 ### Removed
