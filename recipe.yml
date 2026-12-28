@@ -123,7 +123,7 @@ config:
         limit: 5
     navigation.block_layout:
       # Simple config, so applying the recipe twice does not add the
-      # Dashboard and Help items twice. The UUIDs are from
+      # Dashboard and Documentation items twice. The UUIDs are from
       # navigation.block_layout.yml. The Dashboard item is written whole: on
       # Drupal 11.4 it replaces the Shortcuts block that UUID holds, and on
       # 11.5, where that block is gone, it is added as a complete component.
@@ -143,12 +143,12 @@ config:
           region: footer
           configuration:
             id: navigation_link
-            label: Help
+            label: Documentation
             label_display: '0'
             provider: navigation
-            title: Help
+            title: Documentation
             uri: 'https://project.pages.drupalcode.org/drupal_cms'
-            icon_class: help
+            icon_class: file
           weight: -2
           additional: []
     project_browser.admin_settings:
