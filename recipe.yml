@@ -72,6 +72,8 @@ config:
       - system.menu.navigation-user-links
     system:
       - system.menu.footer
+    # The date formats of the formatter "Smart Date".
+    smart_date: '*'
     # Core's own content and people admin views, created here as
     # drupal_cms_content_type_base and drupal_cms_admin_ui used to, before any
     # Varbase recipe adds to them.
