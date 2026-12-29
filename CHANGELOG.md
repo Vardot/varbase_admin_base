@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.11] - 2026-12-29
+### Fixed
+- Give new sites the date formats of the formatter "Smart Date". Before, a page that printed a date in this
+  format showed an error
+  ([#3634045](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634045)).
+- Call the link to the Drupal CMS documentation "Documentation". Before, the administration menu had two
+  entries called "Help"
+  ([#3634043](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634043)).
+### Changed
+- Require Varbase Recipes 1.0.6.
+
 ## [1.0.10] - 2026-12-27
 ### Fixed
 - Show the Varbase logo, emblem and favicon in the administration pages of a Drupal CMS site: the paths
@@ -164,7 +175,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Admin Base recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.10...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.11...1.0.x
+[1.0.11]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.10...1.0.11
 [1.0.10]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.9...1.0.10
 [1.0.9]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.8...1.0.9
 [1.0.8]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.7...1.0.8
