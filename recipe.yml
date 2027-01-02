@@ -46,7 +46,6 @@ install:
   # removed from Drupal CMS 2.2 and its last release requires Tagify 1, which
   # no longer installs beside Drupal CMS, so Varbase carries it here.
   - announcements_feed
-  - automatic_updates
   - contextual
   - dashboard
   - dblog
@@ -56,6 +55,7 @@ install:
   - menu_block
   - menu_link_content
   - menu_ui
+  - package_manager
   - project_browser
   - sam
   - tagify
@@ -112,9 +112,6 @@ config:
     announcements_feed.settings:
       simpleConfigUpdate:
         limit: 2
-    automatic_updates.settings:
-      simpleConfigUpdate:
-        allow_core_minor_updates: true
     core.menu.static_menu_link_overrides:
       overrideMenuLinks:
         announcements_feed.announcement:
