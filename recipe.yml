@@ -157,6 +157,14 @@ config:
       simpleConfigUpdate:
         allow_ui_install: true
         max_selections: 1
+    # The roles a Site Admin may give or take. Administrator stays out.
+    roleassign.settings:
+      simpleConfigUpdate:
+        roleassign_roles:
+          - content_admin
+          - content_editor
+          - seo_admin
+          - site_admin
     system.theme:
       simpleConfigUpdate:
         admin: gin
