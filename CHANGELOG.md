@@ -7,6 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.0.12] - 2027-01-02
+### Fixed
+- Fix the error at the end of the installation when the update server does not answer
+  ([#3634048](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634048)).
+- Fix the empty list of roles for a Site Admin. On an existing site, an Administrator ticks the roles at
+  `/admin/people/roleassign`
+  ([#3634046](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634046)).
+
+### Changed
+- Leave Settings Tray and Toolbar out of new sites. Existing sites keep them
+  ([#3634047](https://git.drupalcode.org/project/varbase_admin_base/-/work_items/3634047)).
+- Require Varbase Recipes 1.0.8.
+
 ## [1.0.11] - 2026-12-29
 ### Fixed
 - Give new sites the date formats of the formatter "Smart Date". Before, a page that printed a date in this
@@ -175,7 +188,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Initial release of the Varbase Admin Base recipe.
 
-[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.11...1.0.x
+[Unreleased]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.12...1.0.x
+[1.0.12]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.11...1.0.12
 [1.0.11]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.10...1.0.11
 [1.0.10]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.9...1.0.10
 [1.0.9]: https://git.drupalcode.org/project/varbase_admin_base/-/compare/1.0.8...1.0.9
