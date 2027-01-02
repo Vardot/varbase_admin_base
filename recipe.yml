@@ -25,7 +25,6 @@ install:
   - syslog
   - update
   - autosave_form
-  - settings_tray
   - taxonomy_manager
   - taxonomy_access_fix
   - coffee
@@ -233,7 +232,6 @@ config:
         - 'access site in maintenance mode'
         - 'access site reports'
         - 'access taxonomy manager list'
-        - 'access toolbar'
         - 'access trash'
         - 'restore node entities'
         - 'restore taxonomy_term entities'
@@ -256,7 +254,6 @@ config:
         - 'access site in maintenance mode'
         - 'access site reports'
         - 'access taxonomy manager list'
-        - 'access toolbar'
         - 'access trash'
         - 'administer footer menu items'
         - 'administer main menu items'
@@ -280,7 +277,6 @@ config:
         - 'access navigation'
         - 'access site in maintenance mode'
         - 'access site reports'
-        - 'access toolbar'
         - 'access trash'
         - 'view deleted entities'
         - 'view editoria11y checker'
@@ -301,7 +297,6 @@ config:
         - 'access site in maintenance mode'
         - 'access site reports'
         - 'access taxonomy manager list'
-        - 'access toolbar'
         - 'access trash'
         - 'administer account menu items'
         - 'administer account settings'
